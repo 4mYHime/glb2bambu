@@ -1,0 +1,21 @@
+newmtl color1_3a3634
+Kd 0.2275 0.2118 0.2039
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl color2_f1e8e4
+Kd 0.9451 0.9098 0.8941
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
+newmtl color3_1c8fc1
+Kd 0.1098 0.5608 0.7569
+Ka 0 0 0
+Ks 0 0 0
+d 1
+illum 1
+
